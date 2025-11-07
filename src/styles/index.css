@@ -50,3 +50,19 @@ table {
 	border-collapse: collapse;
 	border-spacing: 0;
 }
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: #0a0a0a;
+  overflow: hidden;
+}
+
+#canvas-container {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+}
