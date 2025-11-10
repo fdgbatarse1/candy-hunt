@@ -8,6 +8,7 @@ import Floor from "../components/floor";
 import { useCamera } from "../hooks/useCamera";
 import { useCharacterStore } from "../stores/useCharacterStore";
 import { useGameStore } from "../stores/useGameStore";
+import Path from "../components/path";
 
 function App() {
   useCamera();
@@ -33,6 +34,7 @@ function App() {
 
       <Fences />
       <Candies />
+      <Path />
 
       <Stars
         radius={100}
