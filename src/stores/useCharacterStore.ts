@@ -18,7 +18,7 @@ interface CharacterStore {
 export const useCharacterStore = create<CharacterStore>((set) => ({
   positionRef: null,
   rotationRef: null,
-  targetPosition: new Vector3(0, 0, 0),
+  targetPosition: new Vector3(-20, 0, 0),
   isMoving: false,
   setTarget: (target) =>
     set({

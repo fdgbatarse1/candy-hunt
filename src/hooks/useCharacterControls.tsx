@@ -5,9 +5,9 @@ import { useCharacterStore } from "../stores/useCharacterStore";
 import { useGameStore } from "../stores/useGameStore";
 
 export const useCharacterControls = () => {
-  const positionRef = useRef(new Vector3(0, 0, 0));
-  const rotationRef = useRef(0);
-  const targetRotationRef = useRef(0);
+  const positionRef = useRef(new Vector3(-20, 0, 0));
+  const rotationRef = useRef(Math.PI / 2);
+  const targetRotationRef = useRef(Math.PI / 2);
 
   const directionRef = useRef(new Vector3());
 
